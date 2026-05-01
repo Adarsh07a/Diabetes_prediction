@@ -46,7 +46,7 @@ DiabetIQ/
 ## ⚙️ Installation & Setup
 
 1. Clone the repository
-git clone https://github.com/your-username/DiabetIQ.git  
+git clone https://github.com/Adarsh07a/Diabetes_prediction.git 
 cd DiabetIQ  
 
 2. Install dependencies
@@ -87,7 +87,7 @@ Always consult a healthcare professional for medical advice.
 
 ## 🌐 Live Demo
 
-https://your-live-link.streamlit.app/
+adarsh07a-diabetes-prediction-app-wlwgvb.streamlit.app
 
 ---
 
